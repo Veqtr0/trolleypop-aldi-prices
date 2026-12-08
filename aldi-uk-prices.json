@@ -1,7 +1,7 @@
 {
   "version": 1,
   "cadence": "monthly",
-  "updatedAtIso": "2026-12-08T12:18:42Z",
+  "updatedAtIso": "2026-12-08T12:44:14Z",
   "items": [
     {
       "sku": "p_baby_tomatoes",
@@ -82,7 +82,7 @@
     },
     {
       "sku": "p_sweet_potatoes",
-      "pricePence": 89,
+      "pricePence": 119,
       "packSizeDisplay": "1kg",
       "isSuperSix": true,
       "inStock": true
@@ -187,7 +187,7 @@
     },
     {
       "sku": "b_plain_naan",
-      "pricePence": 95,
+      "pricePence": 145,
       "packSizeDisplay": "2 pack",
       "isSuperSix": false,
       "inStock": true
@@ -236,7 +236,7 @@
     },
     {
       "sku": "m_chicken_thighs",
-      "pricePence": 249,
+      "pricePence": 399,
       "packSizeDisplay": "500g",
       "isSuperSix": false,
       "inStock": true
@@ -266,12 +266,12 @@
       "sku": "m_bacon_lardons",
       "pricePence": 159,
       "packSizeDisplay": "200g",
-      "isSuperSix": true,
+      "isSuperSix": false,
       "inStock": true
     },
     {
       "sku": "m_chorizo",
-      "pricePence": 189,
+      "pricePence": 229,
       "packSizeDisplay": "225g",
       "isSuperSix": false,
       "inStock": true
@@ -327,7 +327,7 @@
     },
     {
       "sku": "c_cheddar",
-      "pricePence": 245,
+      "pricePence": 199,
       "packSizeDisplay": "400g",
       "isSuperSix": false,
       "inStock": true
@@ -341,7 +341,7 @@
     },
     {
       "sku": "c_greek_yogurt",
-      "pricePence": 119,
+      "pricePence": 149,
       "packSizeDisplay": "500g",
       "isSuperSix": false,
       "inStock": true
@@ -362,35 +362,35 @@
     },
     {
       "sku": "c_butter",
-      "pricePence": 185,
+      "pricePence": 229,
       "packSizeDisplay": "250g",
       "isSuperSix": false,
       "inStock": true
     },
     {
       "sku": "c_creme_fraiche",
-      "pricePence": 109,
+      "pricePence": 119,
       "packSizeDisplay": "300ml",
       "isSuperSix": false,
       "inStock": true
     },
     {
       "sku": "c_soured_cream",
-      "pricePence": 85,
+      "pricePence": 109,
       "packSizeDisplay": "300ml",
       "isSuperSix": false,
       "inStock": true
     },
     {
       "sku": "c_eggs",
-      "pricePence": 149,
+      "pricePence": 329,
       "packSizeDisplay": "6 pack",
       "isSuperSix": false,
       "inStock": true
     },
     {
       "sku": "c_mozzarella",
-      "pricePence": 55,
+      "pricePence": 99,
       "packSizeDisplay": "125g",
       "isSuperSix": false,
       "inStock": true
@@ -411,14 +411,14 @@
     },
     {
       "sku": "c_fresh_soup",
-      "pricePence": 149,
+      "pricePence": 159,
       "packSizeDisplay": "600g",
       "isSuperSix": false,
       "inStock": true
     },
     {
       "sku": "c_gnocchi",
-      "pricePence": 89,
+      "pricePence": 99,
       "packSizeDisplay": "500g",
       "isSuperSix": false,
       "inStock": true
@@ -432,7 +432,7 @@
     },
     {
       "sku": "cp_penne",
-      "pricePence": 69,
+      "pricePence": 41,
       "packSizeDisplay": "500g",
       "isSuperSix": false,
       "inStock": true
@@ -474,7 +474,7 @@
     },
     {
       "sku": "cp_passata",
-      "pricePence": 59,
+      "pricePence": 45,
       "packSizeDisplay": "500g",
       "isSuperSix": false,
       "inStock": true
@@ -621,7 +621,7 @@
     },
     {
       "sku": "s_oat_bars",
-      "pricePence": 199,
+      "pricePence": 169,
       "packSizeDisplay": "4 pack",
       "isSuperSix": false,
       "inStock": true
@@ -691,7 +691,7 @@
     },
     {
       "sku": "d_sparkling_water",
-      "pricePence": 129,
+      "pricePence": 149,
       "packSizeDisplay": "4 x 1L",
       "isSuperSix": false,
       "inStock": true
@@ -705,7 +705,7 @@
     },
     {
       "sku": "d_apple_juice",
-      "pricePence": 99,
+      "pricePence": 159,
       "packSizeDisplay": "1L",
       "isSuperSix": false,
       "inStock": true
@@ -726,7 +726,7 @@
     },
     {
       "sku": "f_chicken_strips",
-      "pricePence": 399,
+      "pricePence": 249,
       "packSizeDisplay": "450g",
       "isSuperSix": false,
       "inStock": true
