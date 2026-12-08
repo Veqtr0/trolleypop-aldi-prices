@@ -1,0 +1,770 @@
+{
+  "version": 1,
+  "cadence": "monthly",
+  "updatedAtIso": "2026-12-08T12:18:42Z",
+  "items": [
+    {
+      "sku": "p_baby_tomatoes",
+      "pricePence": 99,
+      "packSizeDisplay": "325g",
+      "isSuperSix": false,
+      "inStock": true
+    },
+    {
+      "sku": "p_red_onions",
+      "pricePence": 95,
+      "packSizeDisplay": "1kg",
+      "isSuperSix": false,
+      "inStock": true
+    },
+    {
+      "sku": "p_brown_onions",
+      "pricePence": 95,
+      "packSizeDisplay": "1kg",
+      "isSuperSix": false,
+      "inStock": true
+    },
+    {
+      "sku": "p_garlic",
+      "pricePence": 59,
+      "packSizeDisplay": "4 pack",
+      "isSuperSix": true,
+      "inStock": true
+    },
+    {
+      "sku": "p_mixed_peppers",
+      "pricePence": 175,
+      "packSizeDisplay": "3 pack",
+      "isSuperSix": false,
+      "inStock": true
+    },
+    {
+      "sku": "p_broccoli",
+      "pricePence": 86,
+      "packSizeDisplay": "360g",
+      "isSuperSix": false,
+      "inStock": true
+    },
+    {
+      "sku": "p_baby_spinach",
+      "pricePence": 109,
+      "packSizeDisplay": "240g",
+      "isSuperSix": false,
+      "inStock": true
+    },
+    {
+      "sku": "p_mushrooms",
+      "pricePence": 129,
+      "packSizeDisplay": "400g",
+      "isSuperSix": false,
+      "inStock": true
+    },
+    {
+      "sku": "p_carrots",
+      "pricePence": 75,
+      "packSizeDisplay": "1kg",
+      "isSuperSix": false,
+      "inStock": true
+    },
+    {
+      "sku": "p_baby_potatoes",
+      "pricePence": 99,
+      "packSizeDisplay": "1kg",
+      "isSuperSix": false,
+      "inStock": true
+    },
+    {
+      "sku": "p_baking_potatoes",
+      "pricePence": 85,
+      "packSizeDisplay": "4 pack",
+      "isSuperSix": false,
+      "inStock": true
+    },
+    {
+      "sku": "p_sweet_potatoes",
+      "pricePence": 89,
+      "packSizeDisplay": "1kg",
+      "isSuperSix": true,
+      "inStock": true
+    },
+    {
+      "sku": "p_courgettes",
+      "pricePence": 139,
+      "packSizeDisplay": "3 pack",
+      "isSuperSix": false,
+      "inStock": true
+    },
+    {
+      "sku": "p_mixed_salad",
+      "pricePence": 89,
+      "packSizeDisplay": "120g",
+      "isSuperSix": false,
+      "inStock": true
+    },
+    {
+      "sku": "p_cucumber",
+      "pricePence": 99,
+      "packSizeDisplay": "1 each",
+      "isSuperSix": false,
+      "inStock": true
+    },
+    {
+      "sku": "p_spring_onions",
+      "pricePence": 65,
+      "packSizeDisplay": "100g",
+      "isSuperSix": false,
+      "inStock": true
+    },
+    {
+      "sku": "p_fresh_coriander",
+      "pricePence": 50,
+      "packSizeDisplay": "30g",
+      "isSuperSix": false,
+      "inStock": true
+    },
+    {
+      "sku": "p_lemons",
+      "pricePence": 89,
+      "packSizeDisplay": "4 pack",
+      "isSuperSix": false,
+      "inStock": true
+    },
+    {
+      "sku": "p_bananas",
+      "pricePence": 78,
+      "packSizeDisplay": "5 pack",
+      "isSuperSix": false,
+      "inStock": true
+    },
+    {
+      "sku": "p_apples",
+      "pricePence": 159,
+      "packSizeDisplay": "6 pack",
+      "isSuperSix": false,
+      "inStock": true
+    },
+    {
+      "sku": "p_easy_peelers",
+      "pricePence": 169,
+      "packSizeDisplay": "600g",
+      "isSuperSix": false,
+      "inStock": true
+    },
+    {
+      "sku": "p_stir_fry_veg",
+      "pricePence": 99,
+      "packSizeDisplay": "320g",
+      "isSuperSix": false,
+      "inStock": true
+    },
+    {
+      "sku": "b_wholemeal_loaf",
+      "pricePence": 79,
+      "packSizeDisplay": "800g",
+      "isSuperSix": false,
+      "inStock": true
+    },
+    {
+      "sku": "b_sourdough",
+      "pricePence": 159,
+      "packSizeDisplay": "500g",
+      "isSuperSix": false,
+      "inStock": true
+    },
+    {
+      "sku": "b_tortilla_wraps",
+      "pricePence": 99,
+      "packSizeDisplay": "8 pack",
+      "isSuperSix": false,
+      "inStock": true
+    },
+    {
+      "sku": "b_naan",
+      "pricePence": 69,
+      "packSizeDisplay": "2 pack",
+      "isSuperSix": false,
+      "inStock": true
+    },
+    {
+      "sku": "b_plain_naan",
+      "pricePence": 95,
+      "packSizeDisplay": "2 pack",
+      "isSuperSix": false,
+      "inStock": true
+    },
+    {
+      "sku": "b_brioche_buns",
+      "pricePence": 99,
+      "packSizeDisplay": "4 pack",
+      "isSuperSix": false,
+      "inStock": true
+    },
+    {
+      "sku": "b_pitta",
+      "pricePence": 69,
+      "packSizeDisplay": "6 pack",
+      "isSuperSix": false,
+      "inStock": true
+    },
+    {
+      "sku": "b_crumpets",
+      "pricePence": 45,
+      "packSizeDisplay": "6 pack",
+      "isSuperSix": false,
+      "inStock": true
+    },
+    {
+      "sku": "b_bagels",
+      "pricePence": 109,
+      "packSizeDisplay": "5 pack",
+      "isSuperSix": false,
+      "inStock": true
+    },
+    {
+      "sku": "b_garlic_baguette",
+      "pricePence": 79,
+      "packSizeDisplay": "170g",
+      "isSuperSix": false,
+      "inStock": true
+    },
+    {
+      "sku": "m_chicken_breast",
+      "pricePence": 469,
+      "packSizeDisplay": "650g",
+      "isSuperSix": false,
+      "inStock": true
+    },
+    {
+      "sku": "m_chicken_thighs",
+      "pricePence": 249,
+      "packSizeDisplay": "500g",
+      "isSuperSix": false,
+      "inStock": true
+    },
+    {
+      "sku": "m_beef_mince",
+      "pricePence": 345,
+      "packSizeDisplay": "500g",
+      "isSuperSix": false,
+      "inStock": true
+    },
+    {
+      "sku": "m_pork_sausages",
+      "pricePence": 229,
+      "packSizeDisplay": "454g (8 pack)",
+      "isSuperSix": false,
+      "inStock": true
+    },
+    {
+      "sku": "m_turkey_mince",
+      "pricePence": 299,
+      "packSizeDisplay": "500g",
+      "isSuperSix": false,
+      "inStock": true
+    },
+    {
+      "sku": "m_bacon_lardons",
+      "pricePence": 159,
+      "packSizeDisplay": "200g",
+      "isSuperSix": true,
+      "inStock": true
+    },
+    {
+      "sku": "m_chorizo",
+      "pricePence": 189,
+      "packSizeDisplay": "225g",
+      "isSuperSix": false,
+      "inStock": true
+    },
+    {
+      "sku": "m_salmon_fillets",
+      "pricePence": 379,
+      "packSizeDisplay": "240g (2 pack)",
+      "isSuperSix": false,
+      "inStock": true
+    },
+    {
+      "sku": "m_king_prawns",
+      "pricePence": 299,
+      "packSizeDisplay": "180g",
+      "isSuperSix": false,
+      "inStock": true
+    },
+    {
+      "sku": "m_chicken_goujons",
+      "pricePence": 279,
+      "packSizeDisplay": "270g",
+      "isSuperSix": false,
+      "inStock": true
+    },
+    {
+      "sku": "m_beef_burgers",
+      "pricePence": 329,
+      "packSizeDisplay": "454g (4 pack)",
+      "isSuperSix": false,
+      "inStock": true
+    },
+    {
+      "sku": "m_ham_slices",
+      "pricePence": 229,
+      "packSizeDisplay": "120g",
+      "isSuperSix": false,
+      "inStock": true
+    },
+    {
+      "sku": "m_tofu",
+      "pricePence": 175,
+      "packSizeDisplay": "280g",
+      "isSuperSix": false,
+      "inStock": true
+    },
+    {
+      "sku": "m_veggie_sausages",
+      "pricePence": 199,
+      "packSizeDisplay": "300g (6 pack)",
+      "isSuperSix": false,
+      "inStock": true
+    },
+    {
+      "sku": "c_cheddar",
+      "pricePence": 245,
+      "packSizeDisplay": "400g",
+      "isSuperSix": false,
+      "inStock": true
+    },
+    {
+      "sku": "c_halloumi",
+      "pricePence": 195,
+      "packSizeDisplay": "225g",
+      "isSuperSix": false,
+      "inStock": true
+    },
+    {
+      "sku": "c_greek_yogurt",
+      "pricePence": 119,
+      "packSizeDisplay": "500g",
+      "isSuperSix": false,
+      "inStock": true
+    },
+    {
+      "sku": "c_semi_milk",
+      "pricePence": 169,
+      "packSizeDisplay": "2.27L (4 pint)",
+      "isSuperSix": false,
+      "inStock": true
+    },
+    {
+      "sku": "c_oat_milk",
+      "pricePence": 99,
+      "packSizeDisplay": "1L",
+      "isSuperSix": false,
+      "inStock": true
+    },
+    {
+      "sku": "c_butter",
+      "pricePence": 185,
+      "packSizeDisplay": "250g",
+      "isSuperSix": false,
+      "inStock": true
+    },
+    {
+      "sku": "c_creme_fraiche",
+      "pricePence": 109,
+      "packSizeDisplay": "300ml",
+      "isSuperSix": false,
+      "inStock": true
+    },
+    {
+      "sku": "c_soured_cream",
+      "pricePence": 85,
+      "packSizeDisplay": "300ml",
+      "isSuperSix": false,
+      "inStock": true
+    },
+    {
+      "sku": "c_eggs",
+      "pricePence": 149,
+      "packSizeDisplay": "6 pack",
+      "isSuperSix": false,
+      "inStock": true
+    },
+    {
+      "sku": "c_mozzarella",
+      "pricePence": 55,
+      "packSizeDisplay": "125g",
+      "isSuperSix": false,
+      "inStock": true
+    },
+    {
+      "sku": "c_parmesan",
+      "pricePence": 199,
+      "packSizeDisplay": "100g",
+      "isSuperSix": false,
+      "inStock": true
+    },
+    {
+      "sku": "c_houmous",
+      "pricePence": 99,
+      "packSizeDisplay": "200g",
+      "isSuperSix": false,
+      "inStock": true
+    },
+    {
+      "sku": "c_fresh_soup",
+      "pricePence": 149,
+      "packSizeDisplay": "600g",
+      "isSuperSix": false,
+      "inStock": true
+    },
+    {
+      "sku": "c_gnocchi",
+      "pricePence": 89,
+      "packSizeDisplay": "500g",
+      "isSuperSix": false,
+      "inStock": true
+    },
+    {
+      "sku": "c_katsu_sauce",
+      "pricePence": 169,
+      "packSizeDisplay": "350g",
+      "isSuperSix": false,
+      "inStock": true
+    },
+    {
+      "sku": "cp_penne",
+      "pricePence": 69,
+      "packSizeDisplay": "500g",
+      "isSuperSix": false,
+      "inStock": true
+    },
+    {
+      "sku": "cp_spaghetti",
+      "pricePence": 28,
+      "packSizeDisplay": "500g",
+      "isSuperSix": false,
+      "inStock": true
+    },
+    {
+      "sku": "cp_basmati",
+      "pricePence": 179,
+      "packSizeDisplay": "1kg",
+      "isSuperSix": false,
+      "inStock": true
+    },
+    {
+      "sku": "cp_micro_rice",
+      "pricePence": 69,
+      "packSizeDisplay": "250g",
+      "isSuperSix": false,
+      "inStock": true
+    },
+    {
+      "sku": "cp_egg_noodles",
+      "pricePence": 95,
+      "packSizeDisplay": "250g",
+      "isSuperSix": false,
+      "inStock": true
+    },
+    {
+      "sku": "cp_chopped_toms",
+      "pricePence": 43,
+      "packSizeDisplay": "400g",
+      "isSuperSix": false,
+      "inStock": true
+    },
+    {
+      "sku": "cp_passata",
+      "pricePence": 59,
+      "packSizeDisplay": "500g",
+      "isSuperSix": false,
+      "inStock": true
+    },
+    {
+      "sku": "cp_green_pesto",
+      "pricePence": 89,
+      "packSizeDisplay": "190g",
+      "isSuperSix": false,
+      "inStock": true
+    },
+    {
+      "sku": "cp_red_pesto",
+      "pricePence": 89,
+      "packSizeDisplay": "190g",
+      "isSuperSix": false,
+      "inStock": true
+    },
+    {
+      "sku": "cp_tikka_sauce",
+      "pricePence": 85,
+      "packSizeDisplay": "500g",
+      "isSuperSix": false,
+      "inStock": true
+    },
+    {
+      "sku": "cp_coconut_milk",
+      "pricePence": 75,
+      "packSizeDisplay": "400ml",
+      "isSuperSix": false,
+      "inStock": true
+    },
+    {
+      "sku": "cp_kidney_beans",
+      "pricePence": 79,
+      "packSizeDisplay": "400g",
+      "isSuperSix": false,
+      "inStock": true
+    },
+    {
+      "sku": "cp_chickpeas",
+      "pricePence": 45,
+      "packSizeDisplay": "400g",
+      "isSuperSix": false,
+      "inStock": true
+    },
+    {
+      "sku": "cp_baked_beans",
+      "pricePence": 37,
+      "packSizeDisplay": "410g",
+      "isSuperSix": false,
+      "inStock": true
+    },
+    {
+      "sku": "cp_tuna",
+      "pricePence": 249,
+      "packSizeDisplay": "4 x 145g",
+      "isSuperSix": false,
+      "inStock": true
+    },
+    {
+      "sku": "cp_sweetcorn",
+      "pricePence": 55,
+      "packSizeDisplay": "325g",
+      "isSuperSix": false,
+      "inStock": true
+    },
+    {
+      "sku": "cp_mayo",
+      "pricePence": 95,
+      "packSizeDisplay": "500ml",
+      "isSuperSix": false,
+      "inStock": true
+    },
+    {
+      "sku": "cp_olive_oil",
+      "pricePence": 529,
+      "packSizeDisplay": "750ml",
+      "isSuperSix": false,
+      "inStock": true
+    },
+    {
+      "sku": "cp_soy_sauce",
+      "pricePence": 55,
+      "packSizeDisplay": "150ml",
+      "isSuperSix": false,
+      "inStock": true
+    },
+    {
+      "sku": "cp_honey",
+      "pricePence": 239,
+      "packSizeDisplay": "340g",
+      "isSuperSix": false,
+      "inStock": true
+    },
+    {
+      "sku": "cp_fajita_kit",
+      "pricePence": 55,
+      "packSizeDisplay": "35g",
+      "isSuperSix": false,
+      "inStock": true
+    },
+    {
+      "sku": "cp_oats",
+      "pricePence": 85,
+      "packSizeDisplay": "1kg",
+      "isSuperSix": false,
+      "inStock": true
+    },
+    {
+      "sku": "cp_olives",
+      "pricePence": 89,
+      "packSizeDisplay": "165g",
+      "isSuperSix": false,
+      "inStock": true
+    },
+    {
+      "sku": "cp_spices_salt",
+      "pricePence": 89,
+      "packSizeDisplay": "100g",
+      "isSuperSix": false,
+      "inStock": true
+    },
+    {
+      "sku": "s_crisps",
+      "pricePence": 139,
+      "packSizeDisplay": "6 pack",
+      "isSuperSix": false,
+      "inStock": true
+    },
+    {
+      "sku": "s_rice_cakes",
+      "pricePence": 79,
+      "packSizeDisplay": "135g",
+      "isSuperSix": false,
+      "inStock": true
+    },
+    {
+      "sku": "s_dark_choc",
+      "pricePence": 249,
+      "packSizeDisplay": "125g (5 bars)",
+      "isSuperSix": false,
+      "inStock": true
+    },
+    {
+      "sku": "s_oat_bars",
+      "pricePence": 199,
+      "packSizeDisplay": "4 pack",
+      "isSuperSix": false,
+      "inStock": true
+    },
+    {
+      "sku": "s_popcorn",
+      "pricePence": 119,
+      "packSizeDisplay": "6 pack",
+      "isSuperSix": false,
+      "inStock": true
+    },
+    {
+      "sku": "s_pretzels",
+      "pricePence": 99,
+      "packSizeDisplay": "150g",
+      "isSuperSix": false,
+      "inStock": true
+    },
+    {
+      "sku": "s_digestives",
+      "pricePence": 99,
+      "packSizeDisplay": "300g",
+      "isSuperSix": false,
+      "inStock": true
+    },
+    {
+      "sku": "s_mixed_nuts",
+      "pricePence": 199,
+      "packSizeDisplay": "150g",
+      "isSuperSix": false,
+      "inStock": true
+    },
+    {
+      "sku": "s_cheese_twists",
+      "pricePence": 129,
+      "packSizeDisplay": "125g",
+      "isSuperSix": false,
+      "inStock": true
+    },
+    {
+      "sku": "s_jammie_wheels",
+      "pricePence": 55,
+      "packSizeDisplay": "140g",
+      "isSuperSix": false,
+      "inStock": true
+    },
+    {
+      "sku": "d_tea_bags",
+      "pricePence": 145,
+      "packSizeDisplay": "80 pack",
+      "isSuperSix": false,
+      "inStock": true
+    },
+    {
+      "sku": "d_coffee",
+      "pricePence": 209,
+      "packSizeDisplay": "200g",
+      "isSuperSix": false,
+      "inStock": true
+    },
+    {
+      "sku": "d_orange_squash",
+      "pricePence": 89,
+      "packSizeDisplay": "1.5L",
+      "isSuperSix": false,
+      "inStock": true
+    },
+    {
+      "sku": "d_sparkling_water",
+      "pricePence": 129,
+      "packSizeDisplay": "4 x 1L",
+      "isSuperSix": false,
+      "inStock": true
+    },
+    {
+      "sku": "d_cola_zero",
+      "pricePence": 205,
+      "packSizeDisplay": "6 x 330ml",
+      "isSuperSix": false,
+      "inStock": true
+    },
+    {
+      "sku": "d_apple_juice",
+      "pricePence": 99,
+      "packSizeDisplay": "1L",
+      "isSuperSix": false,
+      "inStock": true
+    },
+    {
+      "sku": "f_peas",
+      "pricePence": 108,
+      "packSizeDisplay": "900g",
+      "isSuperSix": false,
+      "inStock": true
+    },
+    {
+      "sku": "f_sweetcorn",
+      "pricePence": 109,
+      "packSizeDisplay": "900g",
+      "isSuperSix": false,
+      "inStock": true
+    },
+    {
+      "sku": "f_chicken_strips",
+      "pricePence": 399,
+      "packSizeDisplay": "450g",
+      "isSuperSix": false,
+      "inStock": true
+    },
+    {
+      "sku": "f_fish_fingers",
+      "pricePence": 215,
+      "packSizeDisplay": "10 pack",
+      "isSuperSix": false,
+      "inStock": true
+    },
+    {
+      "sku": "f_oven_chips",
+      "pricePence": 199,
+      "packSizeDisplay": "1kg",
+      "isSuperSix": false,
+      "inStock": true
+    },
+    {
+      "sku": "f_mixed_veg",
+      "pricePence": 189,
+      "packSizeDisplay": "640g (4 bags)",
+      "isSuperSix": false,
+      "inStock": true
+    },
+    {
+      "sku": "f_berries",
+      "pricePence": 199,
+      "packSizeDisplay": "500g",
+      "isSuperSix": false,
+      "inStock": true
+    },
+    {
+      "sku": "f_meatballs",
+      "pricePence": 249,
+      "packSizeDisplay": "480g",
+      "isSuperSix": false,
+      "inStock": true
+    }
+  ]
+}
