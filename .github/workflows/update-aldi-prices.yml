@@ -1,0 +1,40 @@
+name: Update Monthly ALDI UK Prices
+
+on:
+  schedule:
+    # 1st of every month at 04:00 UTC
+    - cron: '0 4 1 * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-prices:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Run ALDI UK monthly price scraper
+        run: python3 scripts/scrape_aldi_uk.py --output aldi-uk-prices.json
+
+      - name: Validate aldi-uk-prices.json schema
+        run: python3 scripts/scrape_aldi_uk.py --output aldi-uk-prices.json --validate-only
+
+      - name: Commit and push updated prices if changed
+        run: |
+          if git diff --quiet aldi-uk-prices.json; then
+            echo "No price changes detected; skipping commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add aldi-uk-prices.json
+          git commit -m "chore: update monthly ALDI UK prices ($(date -u +%Y-%m-%d))"
+          git push
