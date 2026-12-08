@@ -1,4 +1,4 @@
-name: Update Monthly ALDI UK Prices
+name: Update Monthly ALDI England Prices
 
 on:
   schedule:
@@ -21,20 +21,29 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: Run ALDI UK monthly price scraper
-        run: python3 scripts/scrape_aldi_uk.py --output aldi-uk-prices.json
+      - name: Run ALDI England monthly food & soft-drink scraper
+        env:
+          ALDI_STORE_POSTCODE: ${{ secrets.ALDI_STORE_POSTCODE }}
+        run: >
+          python3 scripts/scrape_aldi_uk.py
+          --output aldi-uk-prices.json
+          --catalog-output aldi-england-full-catalog.json
 
-      - name: Validate aldi-uk-prices.json schema
-        run: python3 scripts/scrape_aldi_uk.py --output aldi-uk-prices.json --validate-only
+      - name: Validate both JSON feeds (zero alcohol, zero toiletries, England GBP only)
+        run: >
+          python3 scripts/scrape_aldi_uk.py
+          --output aldi-uk-prices.json
+          --catalog-output aldi-england-full-catalog.json
+          --validate-only
 
-      - name: Commit and push updated prices if changed
+      - name: Commit and push updated feeds if changed
         run: |
-          if git diff --quiet aldi-uk-prices.json; then
-            echo "No price changes detected; skipping commit."
+          if [ -z "$(git status --porcelain aldi-uk-prices.json aldi-england-full-catalog.json)" ]; then
+            echo "No price or catalog changes detected; skipping commit."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add aldi-uk-prices.json
-          git commit -m "chore: update monthly ALDI UK prices ($(date -u +%Y-%m-%d))"
+          git add aldi-uk-prices.json aldi-england-full-catalog.json
+          git commit -m "chore: update monthly ALDI England prices ($(date -u +%Y-%m-%d))"
           git push
