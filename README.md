@@ -1,15 +1,19 @@
-# TrolleyPop — Monthly ALDI UK Prices Feed
+# TrolleyPop — Monthly ALDI England Food & Soft-Drinks Price Feeds
 
-Automated, self-healing monthly ALDI UK grocery price scraper that publishes `aldi-uk-prices.json` (all 109 curated SKUs) for the **TrolleyPop** Android app.
+Automated, self-healing monthly ALDI **England** grocery price scraper (`aldi.co.uk`, GBP £ only) publishing two strictly validated JSON feeds for the **TrolleyPop** Android app.
 
-## Public Sync URL (Paste into TrolleyPop)
-```text
-https://raw.githubusercontent.com/Veqtr0/trolleypop-aldi-prices/main/aldi-uk-prices.json
-```
+## Public Sync URLs
+- **109-SKU TrolleyPop Sync Feed** *(paste into TrolleyPop -> Settings -> Optional: Monthly JSON Feed URL -> Sync from URL)*:
+  ```text
+  https://raw.githubusercontent.com/Veqtr0/trolleypop-aldi-prices/main/aldi-uk-prices.json
+  ```
+- **Full ALDI England 8-Aisle Food & Soft-Drinks Catalog**:
+  ```text
+  https://raw.githubusercontent.com/Veqtr0/trolleypop-aldi-prices/main/aldi-england-full-catalog.json
+  ```
 
-In **TrolleyPop**: open **Settings -> Optional: Monthly JSON Feed URL -> Sync from URL** and paste the URL above.
-
-## How It Works
-- **Live ALDI UK Pricing (`scripts/scrape_aldi_uk.py`):** Politely queries ALDI UK's public `api.aldi.co.uk/v3/product-search` JSON endpoint (`currency=GBP`, `serviceType=walk-in`) with rate-limiting (`0.45s` delay), matches by title + aisle category + pack size, converts GBP to integer `pricePence`, and flags current **ALDI Super 6** produce/meat promos (`"isSuperSix": true`).
-- **Zero-Breakage Fallback Rule:** Always loads the previous `aldi-uk-prices.json` first. If any SKU lookup fails, temporarily 404s, or returns an out-of-range price (`< 10p` or `> 25000p`), the previous valid price (or baseline) is preserved so all 109 SKUs stay valid.
-- **Strict Validation & Clean Commits (`.github/workflows/update-aldi-prices.yml`):** Runs automatically on the **1st of every month at 04:00 UTC** (plus manual **Run workflow** anytime), strictly validates UTF-8 JSON & TrolleyPop schema before writing, and commits/pushes **only when at least one item's price, pack size, stock, or Super 6 flag actually changed**.
+## Strict Filtering & Safety Guarantees
+- **England & GBP (£) Lock:** Queries ONLY `aldi.co.uk` (GBP £) and optionally resolves a local England store via the `ALDI_STORE_POSTCODE` GitHub Secret (never hardcoded in the repository), falling back cleanly to general England `aldi.co.uk` walk-in pricing if store lookup is unavailable. Excludes Scotland-only, Northern Ireland, and Republic of Ireland (`aldi.ie` / EUR) lines.
+- **8 Food & Soft-Drink Aisles Only:** `PRODUCE`, `BAKERY`, `MEAT_FISH`, `CHILLED`, `CUPBOARD`, `SNACKS`, `DRINKS` (soft drinks, water, squash, juice, tea, coffee, and milk alternatives ONLY), and `FROZEN`.
+- **Zero Alcohol & Zero Toiletries Gate:** Hard-excludes ALL alcohol (including 0%/low-alcohol beers & wines), toiletries/health/beauty, household & cleaning, baby & nappies, pet food/care, tobacco/vapes, flowers/plants, and Specialbuys — verified by a strict post-scrape validation gate (`--validate-only`) on both files before any commit.
+- **Zero-Breakage Fallback & Monthly Schedule:** Runs automatically on the **1st of every month at 04:00 UTC** (`cron: '0 4 1 * *'`) plus manual **Run workflow**, preserving previous valid prices/baselines on any failed lookup and committing only when actual item data changes.
