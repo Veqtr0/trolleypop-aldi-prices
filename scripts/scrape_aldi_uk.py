@@ -3,7 +3,7 @@
 Self-healing monthly ALDI England food & soft-drinks price scraper for TrolleyPop.
 
 Publishes TWO strictly validated JSON feeds from ALDI UK (`aldi.co.uk`, GBP £ only):
-  1. `aldi-uk-prices.json` — exact 109 curated TrolleyPop SKUs (version 1 schema)
+  1. `aldi-uk-prices.json` — exact 118 curated TrolleyPop SKUs (version 1 schema)
      for immediate in-app sync with live Super 6 flags.
   2. `aldi-england-full-catalog.json` — full ALDI England everyday food & soft-drink
      range across strictly 8 grocery aisles (`PRODUCE`, `BAKERY`, `MEAT_FISH`,
@@ -230,9 +230,9 @@ class SkuSpec:
     search_query: str = ""
 
 
-# Exact 109 ALDI UK SKU reference catalogue for TrolleyPop
+# Exact 118 ALDI UK SKU reference catalogue for TrolleyPop
 CATALOGUE: tuple[SkuSpec, ...] = (
-    # PRODUCE (22)
+    # PRODUCE (24)
     SkuSpec("p_baby_tomatoes", "Baby Plum Tomatoes", "325g", "PRODUCE", 95),
     SkuSpec("p_red_onions", "Red Onions", "1kg", "PRODUCE", 99),
     SkuSpec("p_brown_onions", "Brown Onions", "1kg", "PRODUCE", 95),
@@ -255,7 +255,9 @@ CATALOGUE: tuple[SkuSpec, ...] = (
     SkuSpec("p_apples", "Gala Apples", "6 pack", "PRODUCE", 149),
     SkuSpec("p_easy_peelers", "Easy Peelers Net", "600g", "PRODUCE", 139, "Easy Peelers"),
     SkuSpec("p_stir_fry_veg", "Crunchy Stir Fry Mix", "320g", "PRODUCE", 109, "Stir Fry"),
-    # BAKERY (10)
+    SkuSpec("p_grapes", "Red Seedless Grapes", "200g", "PRODUCE", 95, "Red Seedless Grapes 200g"),
+    SkuSpec("p_limes", "Fresh Limes", "4 pack", "PRODUCE", 89, "Limes"),
+    # BAKERY (11)
     SkuSpec("b_wholemeal_loaf", "Wholemeal Toastie Loaf", "800g", "BAKERY", 75, "Wholemeal Bread 800g"),
     SkuSpec("b_sourdough", "White Sourdough Boule", "500g", "BAKERY", 169, "Sourdough"),
     SkuSpec("b_tortilla_wraps", "Plain Tortilla Wraps", "8 pack", "BAKERY", 99, "Tortilla Wraps 8"),
@@ -266,7 +268,8 @@ CATALOGUE: tuple[SkuSpec, ...] = (
     SkuSpec("b_crumpets", "British Crumpets", "6 pack", "BAKERY", 45, "Crumpets 6"),
     SkuSpec("b_bagels", "Plain New York Bagels", "5 pack", "BAKERY", 109, "Plain Bagels"),
     SkuSpec("b_garlic_baguette", "Garlic & Herb Baguette", "170g", "BAKERY", 39, "Garlic Baguette"),
-    # MEAT_FISH (14)
+    SkuSpec("b_flatbreads", "Flame Baked Flatbreads", "4 pack", "BAKERY", 145, "Flame Baked Flatbreads"),
+    # MEAT_FISH (16)
     SkuSpec("m_chicken_breast", "British Chicken Breast Fillets", "650g", "MEAT_FISH", 449, "Chicken Breast Fillets 650g"),
     SkuSpec("m_chicken_thighs", "Boneless Chicken Thighs", "500g", "MEAT_FISH", 349, "Chicken Thigh Fillets"),
     SkuSpec("m_beef_mince", "5% Fat Beef Mince", "500g", "MEAT_FISH", 369, "5% Beef Mince 500g"),
@@ -281,6 +284,8 @@ CATALOGUE: tuple[SkuSpec, ...] = (
     SkuSpec("m_ham_slices", "Wiltshire Cured Ham", "120g", "MEAT_FISH", 179, "Wiltshire Cured Ham"),
     SkuSpec("m_tofu", "Extra Firm Plain Tofu", "280g", "MEAT_FISH", 129, "Plain Tofu"),
     SkuSpec("m_veggie_sausages", "Plant Menu Veggie Sausages", "300g (6 pack)", "MEAT_FISH", 179, "Plant Menu Sausages"),
+    SkuSpec("m_chicken_wings", "British Chicken Wings", "1kg", "MEAT_FISH", 209, "Chicken Wings 1kg"),
+    SkuSpec("m_salami", "Snack Salami Slices", "100g", "MEAT_FISH", 199, "Snack Salami 100g"),
     # CHILLED (15)
     SkuSpec("c_cheddar", "Mature British Cheddar", "400g", "CHILLED", 269, "Mature Cheddar 400g"),
     SkuSpec("c_halloumi", "Cypriot Halloumi", "225g", "CHILLED", 219, "Halloumi 225g"),
@@ -297,7 +302,7 @@ CATALOGUE: tuple[SkuSpec, ...] = (
     SkuSpec("c_fresh_soup", "Tomato & Basil Fresh Soup", "600g", "CHILLED", 149, "Tomato Basil Soup 600g"),
     SkuSpec("c_gnocchi", "Fresh Potato Gnocchi", "500g", "CHILLED", 99, "Potato Gnocchi 500g"),
     SkuSpec("c_katsu_sauce", "Katsu Curry Cooking Sauce", "350g", "CHILLED", 109, "Katsu Curry Sauce"),
-    # CUPBOARD (24)
+    # CUPBOARD (27)
     SkuSpec("cp_penne", "Italian Penne Pasta", "500g", "CUPBOARD", 41, "Penne Pasta 500g"),
     SkuSpec("cp_spaghetti", "Italian Spaghetti", "500g", "CUPBOARD", 41, "Spaghetti 500g"),
     SkuSpec("cp_basmati", "Basmati Rice", "1kg", "CUPBOARD", 145, "Basmati Rice 1kg"),
@@ -322,7 +327,10 @@ CATALOGUE: tuple[SkuSpec, ...] = (
     SkuSpec("cp_oats", "Scottish Porridge Oats", "1kg", "CUPBOARD", 90, "Porridge Oats 1kg"),
     SkuSpec("cp_olives", "Pitted Green Olives", "165g", "CUPBOARD", 119, "Pitted Green Olives"),
     SkuSpec("cp_spices_salt", "Seasoning & Spice Staples", "100g", "CUPBOARD", 89, "Ground Paprika"),
-    # SNACKS (10)
+    SkuSpec("cp_bbq_sauce", "Original BBQ Sauce", "480g", "CUPBOARD", 89, "Original BBQ Sauce 480g"),
+    SkuSpec("cp_sweet_chilli", "Sweet Chilli Sauce", "120g", "CUPBOARD", 49, "Sweet Chilli Stir Fry Sauce 120g"),
+    SkuSpec("cp_hot_sauce", "Hot Chilli Sauce", "150ml", "CUPBOARD", 89, "Hot Chilli Sauce 150ml"),
+    # SNACKS (11)
     SkuSpec("s_crisps", "Ready Salted Ridged Crisps", "6 pack", "SNACKS", 135, "Ready Salted Crisps 6"),
     SkuSpec("s_rice_cakes", "Salted Caramel Rice Cakes", "135g", "SNACKS", 89, "Salted Caramel Rice Cakes"),
     SkuSpec("s_dark_choc", "Moser Roth 70% Dark Chocolate", "125g (5 bars)", "SNACKS", 149, "Moser Roth Dark Chocolate 70%"),
@@ -333,6 +341,7 @@ CATALOGUE: tuple[SkuSpec, ...] = (
     SkuSpec("s_mixed_nuts", "Roasted Salted Cashews", "150g", "SNACKS", 189, "Roasted Salted Cashews"),
     SkuSpec("s_cheese_twists", "Cheddar Cheese Straws", "125g", "SNACKS", 115, "Cheese Twists"),
     SkuSpec("s_jammie_wheels", "Jammie Wheels Biscuits", "140g", "SNACKS", 55, "Jammie Wheels"),
+    SkuSpec("s_cream_crackers", "Cream Crackers", "300g", "SNACKS", 49, "Cream Crackers 300g"),
     # DRINKS (6)
     SkuSpec("d_tea_bags", "Gold Label Tea Bags", "80 pack", "DRINKS", 159, "Gold Label Tea Bags 80"),
     SkuSpec("d_coffee", "Alcafé Rich Roast Instant Coffee", "200g", "DRINKS", 219, "Rich Roast Instant Coffee 200g"),
@@ -645,7 +654,7 @@ def fetch_full_england_catalog(
     Fetch the full everyday ALDI England food & soft-drink catalog across strictly
     the 8 approved grocery aisles. Returns:
       - catalog_by_sku (clean schema dicts for aldi-england-full-catalog.json)
-      - raw_products (raw ALDI objects for fast local matching of the 109 TrolleyPop SKUs)
+      - raw_products (raw ALDI objects for fast local matching of the 118 TrolleyPop SKUs)
       - status string
     """
     catalog_by_sku: dict[str, dict[str, Any]] = {}
@@ -795,6 +804,12 @@ def extract_aldi_candidate(
         if spec.sku == "c_semi_milk" and "uht" in title_lower:
             continue
 
+        if spec.sku == "cp_sweet_chilli" and any(w in title_lower for w in ("rice cake", "cracker", "crisp", "wave", "pizza", "skewer")):
+            continue
+
+        if spec.sku == "cp_hot_sauce" and any(w in title_lower for w in ("con carne", "cooking", "pasta", "peanut", "beans", "rice", "noodle", "sweet chilli")):
+            continue
+
         if spec.aisle == "MEAT_FISH" and spec.sku not in {"m_tofu", "m_veggie_sausages"}:
             if any(w in title_lower for w in ("vegan", "meat free", "plant menu", "vegetarian")):
                 continue
@@ -863,7 +878,7 @@ def match_core_skus(
     super_six_skus: set[str],
 ) -> tuple[dict[str, dict[str, Any]], str]:
     """
-    Match the 109 TrolleyPop SKUs: first query targeted ALDI search (best relevance),
+    Match the 118 TrolleyPop SKUs: first query targeted ALDI search (best relevance),
     falling back to the already-fetched England catalog in memory if needed.
     """
     updates: dict[str, dict[str, Any]] = {}
@@ -1066,7 +1081,7 @@ def write_if_changed(
 
 def main() -> int:
     parser = argparse.ArgumentParser(description="Monthly ALDI England food & soft-drinks price scraper for TrolleyPop")
-    parser.add_argument("--output", default="aldi-uk-prices.json", help="Path to 109-SKU TrolleyPop JSON")
+    parser.add_argument("--output", default="aldi-uk-prices.json", help="Path to 118-SKU TrolleyPop JSON")
     parser.add_argument("--catalog-output", default="aldi-england-full-catalog.json", help="Path to full England 8-aisle JSON")
     parser.add_argument("--validate-only", action="store_true", help="Run strict post-scrape validation on both files and exit")
     parser.add_argument("--force", action="store_true", help="Write files even when item values are unchanged")
@@ -1117,13 +1132,13 @@ def main() -> int:
         print(f"[info] Full England 8-aisle catalog crawl: {cat_status}")
 
         live_core, core_status = match_core_skus(raw_catalog, service_point, super_six_skus)
-        print(f"[info] Core 109-SKU matcher: {core_status}")
+        print(f"[info] Core {len(CATALOGUE)}-SKU matcher: {core_status}")
     else:
         print(f"[warn] ALDI UK endpoint unavailable (HTTP {probe_status}); preserving previous valid prices.")
 
     now_iso = utc_now_iso()
 
-    # Build 109-SKU core payload with zero-breakage fallback
+    # Build 118-SKU core payload with zero-breakage fallback
     core_items: list[dict[str, Any]] = []
     core_stats = {"live": 0, "preserved": 0, "baseline": 0, "superSix": 0}
     for spec in CATALOGUE:
@@ -1189,7 +1204,7 @@ def main() -> int:
 
     print(
         f"[ok] Core feed ({core_path}): {'WROTE' if wrote_core else 'UNCHANGED'} "
-        f"(109 SKUs | live={core_stats['live']}, preserved={core_stats['preserved']}, "
+        f"({len(CATALOGUE)} SKUs | live={core_stats['live']}, preserved={core_stats['preserved']}, "
         f"baseline={core_stats['baseline']}, superSix={core_stats['superSix']})"
     )
     print(

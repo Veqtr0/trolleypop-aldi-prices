@@ -3,7 +3,7 @@
 Automated, self-healing monthly ALDI **England** grocery price scraper (`aldi.co.uk`, GBP £ only) publishing two strictly validated JSON feeds for the **TrolleyPop** Android app.
 
 ## Public Sync URLs
-- **109-SKU TrolleyPop Sync Feed** *(paste into TrolleyPop -> Settings -> Optional: Monthly JSON Feed URL -> Sync from URL)*:
+- **118-SKU TrolleyPop Sync Feed** *(paste into TrolleyPop -> Settings -> Optional: Monthly JSON Feed URL -> Sync from URL)*:
   ```text
   https://raw.githubusercontent.com/Veqtr0/trolleypop-aldi-prices/main/aldi-uk-prices.json
   ```

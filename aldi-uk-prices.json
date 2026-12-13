@@ -158,6 +158,20 @@
       "inStock": true
     },
     {
+      "sku": "p_grapes",
+      "pricePence": 95,
+      "packSizeDisplay": "200g",
+      "isSuperSix": false,
+      "inStock": true
+    },
+    {
+      "sku": "p_limes",
+      "pricePence": 115,
+      "packSizeDisplay": "4 pack",
+      "isSuperSix": false,
+      "inStock": true
+    },
+    {
       "sku": "b_wholemeal_loaf",
       "pricePence": 79,
       "packSizeDisplay": "800g",
@@ -224,6 +238,13 @@
       "sku": "b_garlic_baguette",
       "pricePence": 79,
       "packSizeDisplay": "170g",
+      "isSuperSix": false,
+      "inStock": true
+    },
+    {
+      "sku": "b_flatbreads",
+      "pricePence": 145,
+      "packSizeDisplay": "4 pack",
       "isSuperSix": false,
       "inStock": true
     },
@@ -322,6 +343,20 @@
       "sku": "m_veggie_sausages",
       "pricePence": 199,
       "packSizeDisplay": "300g (6 pack)",
+      "isSuperSix": false,
+      "inStock": true
+    },
+    {
+      "sku": "m_chicken_wings",
+      "pricePence": 209,
+      "packSizeDisplay": "1kg",
+      "isSuperSix": false,
+      "inStock": true
+    },
+    {
+      "sku": "m_salami",
+      "pricePence": 199,
+      "packSizeDisplay": "100g",
       "isSuperSix": false,
       "inStock": true
     },
@@ -599,6 +634,27 @@
       "inStock": true
     },
     {
+      "sku": "cp_bbq_sauce",
+      "pricePence": 89,
+      "packSizeDisplay": "480g",
+      "isSuperSix": false,
+      "inStock": true
+    },
+    {
+      "sku": "cp_sweet_chilli",
+      "pricePence": 49,
+      "packSizeDisplay": "120g",
+      "isSuperSix": false,
+      "inStock": true
+    },
+    {
+      "sku": "cp_hot_sauce",
+      "pricePence": 149,
+      "packSizeDisplay": "150ml",
+      "isSuperSix": false,
+      "inStock": true
+    },
+    {
       "sku": "s_crisps",
       "pricePence": 139,
       "packSizeDisplay": "6 pack",
@@ -665,6 +721,13 @@
       "sku": "s_jammie_wheels",
       "pricePence": 55,
       "packSizeDisplay": "140g",
+      "isSuperSix": false,
+      "inStock": true
+    },
+    {
+      "sku": "s_cream_crackers",
+      "pricePence": 49,
+      "packSizeDisplay": "300g",
       "isSuperSix": false,
       "inStock": true
     },
