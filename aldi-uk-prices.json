@@ -1,7 +1,7 @@
 {
   "version": 1,
   "cadence": "monthly",
-  "updatedAtIso": "2026-12-08T12:44:14Z",
+  "updatedAtIso": "2027-01-01T12:18:04Z",
   "items": [
     {
       "sku": "p_baby_tomatoes",
@@ -26,9 +26,9 @@
     },
     {
       "sku": "p_garlic",
-      "pricePence": 59,
+      "pricePence": 87,
       "packSizeDisplay": "4 pack",
-      "isSuperSix": true,
+      "isSuperSix": false,
       "inStock": true
     },
     {
@@ -54,7 +54,7 @@
     },
     {
       "sku": "p_mushrooms",
-      "pricePence": 129,
+      "pricePence": 128,
       "packSizeDisplay": "400g",
       "isSuperSix": false,
       "inStock": true
@@ -75,16 +75,16 @@
     },
     {
       "sku": "p_baking_potatoes",
-      "pricePence": 85,
+      "pricePence": 79,
       "packSizeDisplay": "4 pack",
-      "isSuperSix": false,
+      "isSuperSix": true,
       "inStock": true
     },
     {
       "sku": "p_sweet_potatoes",
       "pricePence": 119,
       "packSizeDisplay": "1kg",
-      "isSuperSix": true,
+      "isSuperSix": false,
       "inStock": true
     },
     {
@@ -110,9 +110,9 @@
     },
     {
       "sku": "p_spring_onions",
-      "pricePence": 65,
+      "pricePence": 49,
       "packSizeDisplay": "100g",
-      "isSuperSix": false,
+      "isSuperSix": true,
       "inStock": true
     },
     {
@@ -159,7 +159,7 @@
     },
     {
       "sku": "p_grapes",
-      "pricePence": 95,
+      "pricePence": 89,
       "packSizeDisplay": "200g",
       "isSuperSix": false,
       "inStock": true
@@ -180,7 +180,7 @@
     },
     {
       "sku": "b_sourdough",
-      "pricePence": 159,
+      "pricePence": 169,
       "packSizeDisplay": "500g",
       "isSuperSix": false,
       "inStock": true
@@ -236,7 +236,7 @@
     },
     {
       "sku": "b_garlic_baguette",
-      "pricePence": 79,
+      "pricePence": 49,
       "packSizeDisplay": "170g",
       "isSuperSix": false,
       "inStock": true
@@ -257,7 +257,7 @@
     },
     {
       "sku": "m_chicken_thighs",
-      "pricePence": 399,
+      "pricePence": 249,
       "packSizeDisplay": "500g",
       "isSuperSix": false,
       "inStock": true
@@ -285,14 +285,14 @@
     },
     {
       "sku": "m_bacon_lardons",
-      "pricePence": 159,
+      "pricePence": 149,
       "packSizeDisplay": "200g",
       "isSuperSix": false,
       "inStock": true
     },
     {
       "sku": "m_chorizo",
-      "pricePence": 229,
+      "pricePence": 189,
       "packSizeDisplay": "225g",
       "isSuperSix": false,
       "inStock": true
@@ -301,12 +301,12 @@
       "sku": "m_salmon_fillets",
       "pricePence": 379,
       "packSizeDisplay": "240g (2 pack)",
-      "isSuperSix": false,
+      "isSuperSix": true,
       "inStock": true
     },
     {
       "sku": "m_king_prawns",
-      "pricePence": 299,
+      "pricePence": 289,
       "packSizeDisplay": "180g",
       "isSuperSix": false,
       "inStock": true
@@ -362,7 +362,7 @@
     },
     {
       "sku": "c_cheddar",
-      "pricePence": 199,
+      "pricePence": 245,
       "packSizeDisplay": "400g",
       "isSuperSix": false,
       "inStock": true
@@ -376,14 +376,14 @@
     },
     {
       "sku": "c_greek_yogurt",
-      "pricePence": 149,
+      "pricePence": 99,
       "packSizeDisplay": "500g",
       "isSuperSix": false,
       "inStock": true
     },
     {
       "sku": "c_semi_milk",
-      "pricePence": 169,
+      "pricePence": 175,
       "packSizeDisplay": "2.27L (4 pint)",
       "isSuperSix": false,
       "inStock": true
@@ -397,35 +397,35 @@
     },
     {
       "sku": "c_butter",
-      "pricePence": 229,
+      "pricePence": 185,
       "packSizeDisplay": "250g",
       "isSuperSix": false,
       "inStock": true
     },
     {
       "sku": "c_creme_fraiche",
-      "pricePence": 119,
+      "pricePence": 75,
       "packSizeDisplay": "300ml",
       "isSuperSix": false,
       "inStock": true
     },
     {
       "sku": "c_soured_cream",
-      "pricePence": 109,
+      "pricePence": 85,
       "packSizeDisplay": "300ml",
       "isSuperSix": false,
       "inStock": true
     },
     {
       "sku": "c_eggs",
-      "pricePence": 329,
+      "pricePence": 149,
       "packSizeDisplay": "6 pack",
       "isSuperSix": false,
       "inStock": true
     },
     {
       "sku": "c_mozzarella",
-      "pricePence": 99,
+      "pricePence": 55,
       "packSizeDisplay": "125g",
       "isSuperSix": false,
       "inStock": true
@@ -446,14 +446,14 @@
     },
     {
       "sku": "c_fresh_soup",
-      "pricePence": 159,
+      "pricePence": 149,
       "packSizeDisplay": "600g",
       "isSuperSix": false,
       "inStock": true
     },
     {
       "sku": "c_gnocchi",
-      "pricePence": 99,
+      "pricePence": 89,
       "packSizeDisplay": "500g",
       "isSuperSix": false,
       "inStock": true
@@ -474,7 +474,7 @@
     },
     {
       "sku": "cp_spaghetti",
-      "pricePence": 28,
+      "pricePence": 34,
       "packSizeDisplay": "500g",
       "isSuperSix": false,
       "inStock": true
@@ -586,7 +586,7 @@
     },
     {
       "sku": "cp_olive_oil",
-      "pricePence": 529,
+      "pricePence": 749,
       "packSizeDisplay": "750ml",
       "isSuperSix": false,
       "inStock": true
@@ -600,7 +600,7 @@
     },
     {
       "sku": "cp_honey",
-      "pricePence": 239,
+      "pricePence": 229,
       "packSizeDisplay": "340g",
       "isSuperSix": false,
       "inStock": true
@@ -656,7 +656,7 @@
     },
     {
       "sku": "s_crisps",
-      "pricePence": 139,
+      "pricePence": 129,
       "packSizeDisplay": "6 pack",
       "isSuperSix": false,
       "inStock": true
@@ -712,7 +712,7 @@
     },
     {
       "sku": "s_cheese_twists",
-      "pricePence": 129,
+      "pricePence": 125,
       "packSizeDisplay": "125g",
       "isSuperSix": false,
       "inStock": true
@@ -775,7 +775,7 @@
     },
     {
       "sku": "f_peas",
-      "pricePence": 108,
+      "pricePence": 109,
       "packSizeDisplay": "900g",
       "isSuperSix": false,
       "inStock": true
@@ -789,14 +789,14 @@
     },
     {
       "sku": "f_chicken_strips",
-      "pricePence": 249,
+      "pricePence": 299,
       "packSizeDisplay": "450g",
       "isSuperSix": false,
       "inStock": true
     },
     {
       "sku": "f_fish_fingers",
-      "pricePence": 215,
+      "pricePence": 239,
       "packSizeDisplay": "10 pack",
       "isSuperSix": false,
       "inStock": true
